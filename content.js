@@ -122,9 +122,11 @@
       </div>
       
       <div class="side-panel" id="side-panel" style="display:none">
-        <div class="panel-count" id="panel-count">בחר הודעות</div>
-        <button class="panel-btn hide-btn" id="hide-btn" disabled>הסתר</button>
-        <button class="panel-btn cancel-btn" id="cancel-btn">ביטול</button>
+        <div class="panel-count" id="panel-count">0</div>
+        <div class="panel-buttons">
+          <button class="panel-btn hide-btn" id="hide-btn" disabled>✓</button>
+          <button class="panel-btn cancel-btn" id="cancel-btn">✗</button>
+        </div>
       </div>
     `;
 
@@ -271,9 +273,9 @@
     const count = state.selectedMessages.size;
     const countEl = domCache.get('panel-count');
     const hideBtn = domCache.get('hide-btn');
-    
+
     if (countEl) {
-      countEl.textContent = count === 0 ? 'בחר הודעות' : `${count} נבחרו`;
+      countEl.textContent = count;
     }
     if (hideBtn) {
       hideBtn.disabled = count === 0;

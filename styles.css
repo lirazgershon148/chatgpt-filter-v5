@@ -2,7 +2,7 @@
 
 #filter-v5 {
   position: fixed;
-  top: 16px;
+  bottom: 16px;
   right: 16px;
   z-index: 999999;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -61,7 +61,7 @@
 /* Dropdown */
 .dropdown {
   position: absolute;
-  top: 44px;
+  bottom: 44px;
   right: 0;
   width: 180px;
   background: white;
@@ -70,7 +70,7 @@
   box-shadow: 0 4px 12px rgba(0,0,0,0.15);
   padding: 4px;
   opacity: 0;
-  transform: translateY(-10px);
+  transform: translateY(10px);
   transition: opacity 0.2s ease, transform 0.2s ease;
   pointer-events: none;
 }
@@ -119,19 +119,19 @@
   margin: 4px 8px;
 }
 
-/* Side Panel - פינה ימנית למעלה */
+/* Side Panel - פינה ימנית למטה */
 .side-panel {
   position: fixed;
   right: 16px;
-  top: 64px;
-  width: 140px;
+  bottom: 16px;
+  width: auto;
   background: white;
   border: 1px solid #ddd;
   border-radius: 12px;
   box-shadow: 0 4px 16px rgba(0,0,0,0.15);
-  padding: 16px;
+  padding: 12px;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
   animation: slideIn 0.3s ease;
 }
 
@@ -147,22 +147,36 @@
 }
 
 .panel-count {
-  font-size: 13px;
-  font-weight: 600;
+  font-size: 12px;
+  font-weight: 700;
   text-align: center;
-  color: #333;
+  color: #666;
   margin-bottom: 4px;
 }
 
+/* Wrapper for buttons - horizontal layout */
+.panel-buttons {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+
 .panel-btn {
-  padding: 8px;
+  width: 36px;
+  height: 36px;
+  padding: 0;
   border: 1px solid #ddd;
-  border-radius: 6px;
+  border-radius: 8px;
   cursor: pointer;
-  font-size: 13px;
+  font-size: 18px;
   font-weight: 600;
   transition: all 0.15s ease;
   font-family: inherit;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .hide-btn {
@@ -207,7 +221,7 @@
 .msg-check {
   position: absolute;
   top: 16px;
-  right: 16px;
+  right: 80px;
   z-index: 10;
 }
 
